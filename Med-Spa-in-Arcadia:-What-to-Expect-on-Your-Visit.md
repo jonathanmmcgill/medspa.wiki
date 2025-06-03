@@ -8,7 +8,7 @@ Your experience at a med spa typically begins the moment you walk through the do
 
 The team at a Med Spa in Arcadia is composed of licensed professionals, including nurse practitioners, aestheticians, and physicians. These specialists collaborate to ensure that each guest receives safe and effective treatments. Initial consultations are a crucial part of the process, as they enable a detailed assessment of your skin type, concerns, and desired outcomes.
 
-Personalized Consultation and Treatment Plan
+## Personalized Consultation and Treatment Plan
 
 Before any treatment begins, you’ll have a one-on-one consultation with a skincare expert or medical professional. During this time, you can share your aesthetic goals, ask questions, and discuss any past treatments or skin sensitivities you may have. Based on your input, the provider will recommend a treatment plan designed specifically for you.
 
